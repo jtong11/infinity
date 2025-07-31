@@ -1,0 +1,10 @@
+[package]
+name = "merge_sort"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "merge_sort"
+path = "merge_sort.rs"
+
+[dependencies]
